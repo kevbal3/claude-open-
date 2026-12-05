@@ -1,0 +1,39 @@
+filters:
+  and:
+    - 'type == "job"'
+    - not:
+        - file.inFolder("90 Templates")
+formulas:
+  days_since_update: (today() - date(updated)).days
+views:
+  - type: table
+    name: Active
+    filters:
+      and:
+        - 'status == "active"'
+    order:
+      - file.name
+      - client
+      - contract
+      - next_milestone
+      - waiting_on
+      - formula.days_since_update
+  - type: table
+    name: Pipeline
+    filters:
+      and:
+        - 'status == "pipeline"'
+    order:
+      - file.name
+      - client
+      - bid
+      - next_milestone
+      - waiting_on
+      - formula.days_since_update
+  - type: table
+    name: All
+    order:
+      - file.name
+      - status
+      - client
+      - updated

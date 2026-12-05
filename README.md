@@ -6,6 +6,10 @@ Started 2026-12-05. Distilled from the B8 Construction vault ("One Brain 4").
 
 > **This repo is public.** It holds general lessons and frameworks only. Client names, job numbers, contract sums, license and insurance details, partner splits and anything about money or people stay in the private vault. When a note says "see vault", that's where the specifics live.
 
+## Vault template
+
+[`vault-template/`](vault-template/) is an Obsidian vault that works as shared memory for every AI tool a contractor uses (Claude, ChatGPT, coding agents, always-on agents): rules for agents, a one-page status, a changelog, decisions, job hubs, SOP library and templates. It's built from the vault running a real GC with every company detail removed. Setup is in its [README](vault-template/README.md).
+
 ## Notes
 
 | # | Note | What's in it |
@@ -20,6 +24,9 @@ Started 2026-12-05. Distilled from the B8 Construction vault ("One Brain 4").
 | 08 | [People and labor](notes/08-people-and-labor.md) | Self-perform order, crews, subs, first hires |
 | 09 | [Learning sources](notes/09-learning-sources.md) | Books, groups, people to learn from |
 | -- | [Open questions](notes/open-questions.md) | Decisions not made yet |
+
+## License
+MIT. See [LICENSE](LICENSE).
 
 ## Conventions
 - Dates are absolute: `YYYY-MM-DD`.

@@ -1,0 +1,15 @@
+filters:
+  and:
+    - file.inFolder("00 Inbox")
+    - 'type == "agent-update"'
+views:
+  - type: table
+    name: Waiting to merge
+    filters:
+      and:
+        - 'status == "new"'
+    order:
+      - file.name
+      - agent
+      - date
+      - jobs
