@@ -1,5 +1,7 @@
 # Building a GC company: notes
 
+Maintained by [@kevbal3](https://github.com/kevbal3), who runs the general contractor these notes come from.
+
 Working notes on growing a family general contractor (residential remodels, additions, commercial tenant improvements in Chicago and the North Shore) into a higher-margin commercial GC with a construction-management / owner's-rep line that runs on systems instead of on the owner.
 
 Started 2026-12-05. Distilled from the B8 Construction vault ("One Brain 4").
